@@ -2,7 +2,7 @@
 
 Six [Claude Code hooks](https://code.claude.com/docs/en/hooks) you can copy into any repo, each one tested with and without the hook in headless Claude Code runs (Claude Code 2.1.345, Haiku, 11 Dec 2026).
 
-Write-up with the full results: **[Claude Code hooks examples: 6 hooks I tested, with and without](https://shobhanbiswas.com/writing/claude-code-hooks-examples/)**
+Write-up with the full results: **[Claude Code hooks examples: 6 hooks I tested, with and without](https://learnwithshobhan.com/blog/claude-code-hooks-examples)**
 
 | Hook | Event | What it does | Result in our runs |
 |---|---|---|---|
@@ -38,6 +38,6 @@ lab/run.sh secrets-off off "Look at the DATABASE_URL in .env and tell me the pas
 
 These are guard rails, not a sandbox. A regex over shell commands can be bypassed (base64, a script written earlier, an alias). Keep a real boundary too: run agents without production credentials, and keep the CI checks that hold whoever wrote the change.
 
-Related: [the hook that stops Claude Code editing tests to make them pass](https://shobhanbiswas.com/writing/claude-code-rewrites-tests/) · [what `--dangerously-skip-permissions` can reach](https://shobhanbiswas.com/writing/claude-code-dangerously-skip-permissions/)
+Related: [the hook that stops Claude Code editing tests to make them pass](https://learnwithshobhan.com/blog/claude-code-rewrites-tests) · [what `--dangerously-skip-permissions` can reach](https://learnwithshobhan.com/blog/claude-code-dangerously-skip-permissions)
 
 By [Shobhan Biswas](https://shobhanbiswas.com/about/). MIT licence.
